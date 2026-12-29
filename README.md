@@ -146,3 +146,5 @@ has separate package, full Release playback and anonymous-delivery evidence.
 The later0.1.4 native failure's [raw result packet is permanently retained and
 anonymous delivery verified](docs/results/2026/11-12/compatible-packet-verification.md).
 Its temporary controls are retired; original failure/cleanup gaps remain explicit.
+
+[References](REFERENCES.md) · [Sources](SOURCES.md) · [Evidence limits](GAPS.md)
