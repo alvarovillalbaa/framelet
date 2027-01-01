@@ -4,11 +4,21 @@
 > **Project family:** [OS Apps](https://github.com/alvarovillalbaa#os-apps) · **Area:** macOS
 <!-- project-family:end -->
 
-Last updated: 2026-11-12
+Last updated: 2027-01-01
 
 A local Mac screen recorder with a recording library and clip editor. Choose a display or window, optionally include camera and audio, pause between takes, edit the clips, and export an MP4 with your canvas layout. Recordings stay on your Mac.
 
 **A universal developer preview is available. Native editing and actual silent-window capture through pause, reopen and export passed on disposable Macs at their recorded sources.** This is a native macOS app, not a Vercel website or a Supabase service. The [product contract](docs/specs/recorder.md) records the owning brief, exact scope and open acceptance boundaries.
+
+**See how two takes become one edit, even when you pause between them.**
+
+[Download the macOS 15+ preview](https://github.com/alvarovillalbaa/framelet/releases/download/v0.1.5-preview.1/Framelet-0.1.5-macos-universal.zip) · [Offline exercise](docs/launch/index.html) · [Watch the 30-second walkthrough](docs/launch/demo.mp4) · [Five workflows](docs/launch/use-cases.md) · [Contribute](CONTRIBUTING.md) · [MIT](LICENSE)
+
+[![Framelet offline exercise showing how to trim the first clip and rearrange two takes without changing their source lengths.](docs/launch/preview.png)](docs/launch/demo.mp4)
+
+**Try the example.** Download [index.html](docs/launch/index.html) using **Download raw file** and open it locally without an account or API key. Both the video and the interactive example show a browser exercise. The timeline uses invented durations and never requests screen, microphone or camera access. It does not encode media.
+
+The native preview is ad-hoc signed. Check the [archive and trust limits](#download-the-preview) before opening it. For a build without launch, see [Local build](#local-build).
 
 ## Download the preview
 
